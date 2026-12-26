@@ -35,5 +35,11 @@
       "last 1 firefox version",
       "last 1 safari version"
     ]
+  },
+  "overrides": {
+    "@svgr/plugin-svgo": "^8.1.0",
+    "css-select": "^7.0.0",
+    "domutils": "^4.1.0",
+    "htmlparser2": "^12.0.0"
   }
 }

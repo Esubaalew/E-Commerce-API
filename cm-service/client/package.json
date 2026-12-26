@@ -38,7 +38,11 @@
     ]
   },
   "overrides": {
+    "@svgr/plugin-svgo": "^8.1.0",
     "@tootallnate/once": "^2.0.1",
+    "css-select": "^7.0.0",
+    "domutils": "^4.1.0",
+    "htmlparser2": "^12.0.0",
     "nth-check": "^2.1.1",
     "postcss": "^8.5.15",
     "serialize-javascript": "^7.0.5",
